@@ -1,0 +1,8 @@
+name: zz-min-test
+on:
+  workflow_dispatch:
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
