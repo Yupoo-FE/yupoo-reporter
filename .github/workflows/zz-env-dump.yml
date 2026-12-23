@@ -1,6 +1,9 @@
 name: zz-env-dump
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/zz-env-dump.yml"
 jobs:
   dump:
     runs-on: ubuntu-latest
