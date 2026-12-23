@@ -1,0 +1,11 @@
+name: zz-t1
+on:
+  workflow_dispatch:
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "len=${#S1} len2=${#S2}"
+        env:
+          S1: ${{ secrets.ACTION_TOKEN }}
+          S2: ${{ secrets.YUPOO_ORANIZATION_SECRETS }}
